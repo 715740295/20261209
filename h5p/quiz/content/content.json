@@ -1,0 +1,699 @@
+{
+ "introPage": {
+  "showIntroPage": false,
+  "startButtonText": "開始",
+  "introduction": ""
+ },
+ "progressType": "dots",
+ "passPercentage": 60,
+ "questions": [
+  {
+   "library": "H5P.MultiChoice 1.16",
+   "subContentId": "46683a36-3bc3-42f4-b48f-c152154deab3",
+   "metadata": {
+    "title": "簡單第1題：加法"
+   },
+   "params": {
+    "question": "<p>請計算：7 + 5 = ?</p>",
+    "answers": [
+     {
+      "text": "<div>11</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>12</div>",
+      "correct": true,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>13</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "",
+       "notChosenFeedback": ""
+      }
+     }
+    ],
+    "behaviour": {
+     "enableRetry": false,
+     "enableSolutionsButton": false,
+     "enableCheckButton": true,
+     "type": "single",
+     "singlePoint": true,
+     "randomAnswers": false,
+     "showSolutionsRequiresInput": true,
+     "confirmCheckDialog": false,
+     "confirmRetryDialog": false,
+     "autoCheck": true,
+     "passPercentage": 100,
+     "showScorePoints": true
+    },
+    "UI": {
+     "checkAnswerButton": "檢查",
+     "submitAnswerButton": "送出",
+     "showSolutionButton": "看答案",
+     "tryAgainButton": "再試一次",
+     "tipsLabel": "提示",
+     "scoreBarLabel": "得分 :num / :total",
+     "tipAvailable": "有提示",
+     "feedbackAvailable": "有回饋",
+     "readFeedback": "閱讀回饋",
+     "wrongAnswer": "答錯",
+     "correctAnswer": "答對",
+     "shouldCheck": "應選",
+     "shouldNotCheck": "不應選",
+     "noInput": "請先作答",
+     "a11yCheck": "檢查答案",
+     "a11yShowSolution": "顯示答案",
+     "a11yRetry": "重試"
+    },
+    "overallFeedback": [
+     {
+      "from": 0,
+      "to": 100
+     }
+    ],
+    "media": {
+     "disableImageZooming": false
+    }
+   }
+  },
+  {
+   "library": "H5P.MultiChoice 1.16",
+   "subContentId": "4476c9e8-2f13-4831-9631-aa72794d6e21",
+   "metadata": {
+    "title": "簡單第2題：加法"
+   },
+   "params": {
+    "question": "<p>請計算：18 + 24 = ?</p>",
+    "answers": [
+     {
+      "text": "<div>42</div>",
+      "correct": true,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>32</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>52</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "",
+       "notChosenFeedback": ""
+      }
+     }
+    ],
+    "behaviour": {
+     "enableRetry": false,
+     "enableSolutionsButton": false,
+     "enableCheckButton": true,
+     "type": "single",
+     "singlePoint": true,
+     "randomAnswers": false,
+     "showSolutionsRequiresInput": true,
+     "confirmCheckDialog": false,
+     "confirmRetryDialog": false,
+     "autoCheck": true,
+     "passPercentage": 100,
+     "showScorePoints": true
+    },
+    "UI": {
+     "checkAnswerButton": "檢查",
+     "submitAnswerButton": "送出",
+     "showSolutionButton": "看答案",
+     "tryAgainButton": "再試一次",
+     "tipsLabel": "提示",
+     "scoreBarLabel": "得分 :num / :total",
+     "tipAvailable": "有提示",
+     "feedbackAvailable": "有回饋",
+     "readFeedback": "閱讀回饋",
+     "wrongAnswer": "答錯",
+     "correctAnswer": "答對",
+     "shouldCheck": "應選",
+     "shouldNotCheck": "不應選",
+     "noInput": "請先作答",
+     "a11yCheck": "檢查答案",
+     "a11yShowSolution": "顯示答案",
+     "a11yRetry": "重試"
+    },
+    "overallFeedback": [
+     {
+      "from": 0,
+      "to": 100
+     }
+    ],
+    "media": {
+     "disableImageZooming": false
+    }
+   }
+  },
+  {
+   "library": "H5P.MultiChoice 1.16",
+   "subContentId": "074b05dc-503a-4d6f-9000-5085f548be4f",
+   "metadata": {
+    "title": "簡單第3題：減法"
+   },
+   "params": {
+    "question": "<p>請計算：16 - 9 = ?</p>",
+    "answers": [
+     {
+      "text": "<div>6</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>7</div>",
+      "correct": true,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>8</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "",
+       "notChosenFeedback": ""
+      }
+     }
+    ],
+    "behaviour": {
+     "enableRetry": false,
+     "enableSolutionsButton": false,
+     "enableCheckButton": true,
+     "type": "single",
+     "singlePoint": true,
+     "randomAnswers": false,
+     "showSolutionsRequiresInput": true,
+     "confirmCheckDialog": false,
+     "confirmRetryDialog": false,
+     "autoCheck": true,
+     "passPercentage": 100,
+     "showScorePoints": true
+    },
+    "UI": {
+     "checkAnswerButton": "檢查",
+     "submitAnswerButton": "送出",
+     "showSolutionButton": "看答案",
+     "tryAgainButton": "再試一次",
+     "tipsLabel": "提示",
+     "scoreBarLabel": "得分 :num / :total",
+     "tipAvailable": "有提示",
+     "feedbackAvailable": "有回饋",
+     "readFeedback": "閱讀回饋",
+     "wrongAnswer": "答錯",
+     "correctAnswer": "答對",
+     "shouldCheck": "應選",
+     "shouldNotCheck": "不應選",
+     "noInput": "請先作答",
+     "a11yCheck": "檢查答案",
+     "a11yShowSolution": "顯示答案",
+     "a11yRetry": "重試"
+    },
+    "overallFeedback": [
+     {
+      "from": 0,
+      "to": 100
+     }
+    ],
+    "media": {
+     "disableImageZooming": false
+    }
+   }
+  },
+  {
+   "library": "H5P.MultiChoice 1.16",
+   "subContentId": "e85c20af-b146-47f3-9c38-0324910920cd",
+   "metadata": {
+    "title": "簡單第4題：減法"
+   },
+   "params": {
+    "question": "<p>請計算：50 - 23 = ?</p>",
+    "answers": [
+     {
+      "text": "<div>27</div>",
+      "correct": true,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>37</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>28</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "",
+       "notChosenFeedback": ""
+      }
+     }
+    ],
+    "behaviour": {
+     "enableRetry": false,
+     "enableSolutionsButton": false,
+     "enableCheckButton": true,
+     "type": "single",
+     "singlePoint": true,
+     "randomAnswers": false,
+     "showSolutionsRequiresInput": true,
+     "confirmCheckDialog": false,
+     "confirmRetryDialog": false,
+     "autoCheck": true,
+     "passPercentage": 100,
+     "showScorePoints": true
+    },
+    "UI": {
+     "checkAnswerButton": "檢查",
+     "submitAnswerButton": "送出",
+     "showSolutionButton": "看答案",
+     "tryAgainButton": "再試一次",
+     "tipsLabel": "提示",
+     "scoreBarLabel": "得分 :num / :total",
+     "tipAvailable": "有提示",
+     "feedbackAvailable": "有回饋",
+     "readFeedback": "閱讀回饋",
+     "wrongAnswer": "答錯",
+     "correctAnswer": "答對",
+     "shouldCheck": "應選",
+     "shouldNotCheck": "不應選",
+     "noInput": "請先作答",
+     "a11yCheck": "檢查答案",
+     "a11yShowSolution": "顯示答案",
+     "a11yRetry": "重試"
+    },
+    "overallFeedback": [
+     {
+      "from": 0,
+      "to": 100
+     }
+    ],
+    "media": {
+     "disableImageZooming": false
+    }
+   }
+  },
+  {
+   "library": "H5P.MultiChoice 1.16",
+   "subContentId": "144b7e71-c763-4377-8fe4-4165409b7784",
+   "metadata": {
+    "title": "簡單第5題：乘法"
+   },
+   "params": {
+    "question": "<p>請計算：4 × 6 = ?</p>",
+    "answers": [
+     {
+      "text": "<div>20</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>24</div>",
+      "correct": true,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>28</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "",
+       "notChosenFeedback": ""
+      }
+     }
+    ],
+    "behaviour": {
+     "enableRetry": false,
+     "enableSolutionsButton": false,
+     "enableCheckButton": true,
+     "type": "single",
+     "singlePoint": true,
+     "randomAnswers": false,
+     "showSolutionsRequiresInput": true,
+     "confirmCheckDialog": false,
+     "confirmRetryDialog": false,
+     "autoCheck": true,
+     "passPercentage": 100,
+     "showScorePoints": true
+    },
+    "UI": {
+     "checkAnswerButton": "檢查",
+     "submitAnswerButton": "送出",
+     "showSolutionButton": "看答案",
+     "tryAgainButton": "再試一次",
+     "tipsLabel": "提示",
+     "scoreBarLabel": "得分 :num / :total",
+     "tipAvailable": "有提示",
+     "feedbackAvailable": "有回饋",
+     "readFeedback": "閱讀回饋",
+     "wrongAnswer": "答錯",
+     "correctAnswer": "答對",
+     "shouldCheck": "應選",
+     "shouldNotCheck": "不應選",
+     "noInput": "請先作答",
+     "a11yCheck": "檢查答案",
+     "a11yShowSolution": "顯示答案",
+     "a11yRetry": "重試"
+    },
+    "overallFeedback": [
+     {
+      "from": 0,
+      "to": 100
+     }
+    ],
+    "media": {
+     "disableImageZooming": false
+    }
+   }
+  },
+  {
+   "library": "H5P.MultiChoice 1.16",
+   "subContentId": "d0281375-c0c2-4445-abb9-ff08ba52643f",
+   "metadata": {
+    "title": "簡單第6題：乘法"
+   },
+   "params": {
+    "question": "<p>請計算：7 × 8 = ?</p>",
+    "answers": [
+     {
+      "text": "<div>48</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>54</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>56</div>",
+      "correct": true,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "",
+       "notChosenFeedback": ""
+      }
+     }
+    ],
+    "behaviour": {
+     "enableRetry": false,
+     "enableSolutionsButton": false,
+     "enableCheckButton": true,
+     "type": "single",
+     "singlePoint": true,
+     "randomAnswers": false,
+     "showSolutionsRequiresInput": true,
+     "confirmCheckDialog": false,
+     "confirmRetryDialog": false,
+     "autoCheck": true,
+     "passPercentage": 100,
+     "showScorePoints": true
+    },
+    "UI": {
+     "checkAnswerButton": "檢查",
+     "submitAnswerButton": "送出",
+     "showSolutionButton": "看答案",
+     "tryAgainButton": "再試一次",
+     "tipsLabel": "提示",
+     "scoreBarLabel": "得分 :num / :total",
+     "tipAvailable": "有提示",
+     "feedbackAvailable": "有回饋",
+     "readFeedback": "閱讀回饋",
+     "wrongAnswer": "答錯",
+     "correctAnswer": "答對",
+     "shouldCheck": "應選",
+     "shouldNotCheck": "不應選",
+     "noInput": "請先作答",
+     "a11yCheck": "檢查答案",
+     "a11yShowSolution": "顯示答案",
+     "a11yRetry": "重試"
+    },
+    "overallFeedback": [
+     {
+      "from": 0,
+      "to": 100
+     }
+    ],
+    "media": {
+     "disableImageZooming": false
+    }
+   }
+  },
+  {
+   "library": "H5P.MultiChoice 1.16",
+   "subContentId": "c66ea2ef-ace1-49aa-abe6-2694980c94b8",
+   "metadata": {
+    "title": "簡單第7題：除法"
+   },
+   "params": {
+    "question": "<p>請計算：24 ÷ 6 = ?</p>",
+    "answers": [
+     {
+      "text": "<div>3</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>4</div>",
+      "correct": true,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>6</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "",
+       "notChosenFeedback": ""
+      }
+     }
+    ],
+    "behaviour": {
+     "enableRetry": false,
+     "enableSolutionsButton": false,
+     "enableCheckButton": true,
+     "type": "single",
+     "singlePoint": true,
+     "randomAnswers": false,
+     "showSolutionsRequiresInput": true,
+     "confirmCheckDialog": false,
+     "confirmRetryDialog": false,
+     "autoCheck": true,
+     "passPercentage": 100,
+     "showScorePoints": true
+    },
+    "UI": {
+     "checkAnswerButton": "檢查",
+     "submitAnswerButton": "送出",
+     "showSolutionButton": "看答案",
+     "tryAgainButton": "再試一次",
+     "tipsLabel": "提示",
+     "scoreBarLabel": "得分 :num / :total",
+     "tipAvailable": "有提示",
+     "feedbackAvailable": "有回饋",
+     "readFeedback": "閱讀回饋",
+     "wrongAnswer": "答錯",
+     "correctAnswer": "答對",
+     "shouldCheck": "應選",
+     "shouldNotCheck": "不應選",
+     "noInput": "請先作答",
+     "a11yCheck": "檢查答案",
+     "a11yShowSolution": "顯示答案",
+     "a11yRetry": "重試"
+    },
+    "overallFeedback": [
+     {
+      "from": 0,
+      "to": 100
+     }
+    ],
+    "media": {
+     "disableImageZooming": false
+    }
+   }
+  },
+  {
+   "library": "H5P.MultiChoice 1.16",
+   "subContentId": "f3ec52c8-bd0b-4a47-ae1b-002c9e717192",
+   "metadata": {
+    "title": "簡單第8題：除法"
+   },
+   "params": {
+    "question": "<p>請計算：63 ÷ 9 = ?</p>",
+    "answers": [
+     {
+      "text": "<div>6</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>7</div>",
+      "correct": true,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>8</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "",
+       "notChosenFeedback": ""
+      }
+     }
+    ],
+    "behaviour": {
+     "enableRetry": false,
+     "enableSolutionsButton": false,
+     "enableCheckButton": true,
+     "type": "single",
+     "singlePoint": true,
+     "randomAnswers": false,
+     "showSolutionsRequiresInput": true,
+     "confirmCheckDialog": false,
+     "confirmRetryDialog": false,
+     "autoCheck": true,
+     "passPercentage": 100,
+     "showScorePoints": true
+    },
+    "UI": {
+     "checkAnswerButton": "檢查",
+     "submitAnswerButton": "送出",
+     "showSolutionButton": "看答案",
+     "tryAgainButton": "再試一次",
+     "tipsLabel": "提示",
+     "scoreBarLabel": "得分 :num / :total",
+     "tipAvailable": "有提示",
+     "feedbackAvailable": "有回饋",
+     "readFeedback": "閱讀回饋",
+     "wrongAnswer": "答錯",
+     "correctAnswer": "答對",
+     "shouldCheck": "應選",
+     "shouldNotCheck": "不應選",
+     "noInput": "請先作答",
+     "a11yCheck": "檢查答案",
+     "a11yShowSolution": "顯示答案",
+     "a11yRetry": "重試"
+    },
+    "overallFeedback": [
+     {
+      "from": 0,
+      "to": 100
+     }
+    ],
+    "media": {
+     "disableImageZooming": false
+    }
+   }
+  }
+ ],
+ "disableBackwardsNavigation": false,
+ "randomQuestions": false,
+ "endGame": {
+  "showResultPage": true,
+  "showSolutionButton": true,
+  "showRetryButton": true,
+  "noResultMessage": "完成",
+  "message": "你的成績：",
+  "overallFeedback": [
+   {
+    "from": 0,
+    "to": 100,
+    "feedback": "做得好！看看右邊的知識樹長得如何。"
+   }
+  ],
+  "solutionButtonText": "看答案",
+  "retryButtonText": "再試一次",
+  "finishButtonText": "完成",
+  "submitButtonText": "送出",
+  "showAnimations": false,
+  "skippable": false,
+  "skipButtonText": "略過"
+ },
+ "override": {
+  "checkButton": true
+ },
+ "texts": {
+  "prevButton": "上一題",
+  "nextButton": "下一題",
+  "finishButton": "完成",
+  "submitButton": "送出",
+  "textualProgress": "第 @current 題，共 @total 題",
+  "jumpToQuestion": "第 %d 題，共 %total 題",
+  "questionLabel": "題目",
+  "readSpeakerProgress": "第 @current 題，共 @total 題",
+  "unansweredText": "未作答",
+  "answeredText": "已作答",
+  "currentQuestionText": "目前題目",
+  "navigationLabel": "題目"
+ }
+}
