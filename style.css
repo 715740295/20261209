@@ -1,0 +1,67 @@
+* { box-sizing: border-box; }
+html { overflow-x: hidden; }
+body {
+  margin: 0;
+  max-width: 100%;
+  overflow-x: hidden;
+  font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  background: #f5f7fa;
+  color: #222;
+}
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  background: #1f3b57;
+  color: #fff;
+  padding: 12px max(16px, calc((100% - 1200px) / 2));
+}
+header h1 { margin: 0; font-size: 1.25rem; }
+header label { display: flex; align-items: center; gap: 8px; font-size: 0.95rem; }
+header select {
+  min-height: 40px;
+  padding: 6px 30px 6px 10px;
+  border: 0;
+  border-radius: 6px;
+  background: #fff;
+  color: #222;
+  font: inherit;
+}
+main { width: min(1200px, 100%); margin: 0 auto; padding: 16px; }
+.activity-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: stretch;
+  gap: 16px;
+}
+#h5p-area, #tree-area, #answer-area {
+  min-width: 0;
+  border-radius: 10px;
+  background: #fff;
+  padding: 16px;
+  box-shadow: 0 2px 8px rgb(31 59 87 / 8%);
+}
+h2 { margin: 0 0 12px; font-size: 1.1rem; }
+#h5p-container { min-width: 0; }
+#h5p-container iframe { display: block; width: 100%; max-width: 100%; border: 0; }
+#tree-area { display: flex; flex-direction: column; }
+#tree-canvas { width: 100%; min-width: 0; }
+#tree-canvas canvas { display: block; max-width: 100%; border-radius: 8px; }
+.tree-note { margin: 10px 0 0; color: #49624c; text-align: center; }
+#answer-area { margin-top: 16px; }
+#answer-summary { margin: 0 0 8px; }
+#answer-log { margin: 0; padding-left: 1.5rem; }
+#answer-log li { padding: 5px 0; }
+.answer-correct { color: #26743a; }
+.answer-incorrect { color: #b3261e; }
+.warn { color: #b00020; line-height: 1.6; overflow-wrap: anywhere; }
+
+@media (max-width: 699px) {
+  header { align-items: flex-start; flex-direction: column; gap: 10px; }
+  main { padding: 12px; }
+  .activity-row { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  #h5p-area, #tree-area, #answer-area { padding: 12px; }
+  #answer-area { margin-top: 12px; }
+  #tree-canvas canvas { margin: 0 auto; }
+}
